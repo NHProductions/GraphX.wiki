@@ -1,1 +1,1 @@
-Welcome to the GraphX wiki!
+GraphXAPI is a API for the GraphX graph editor. It features tools that enable easier handling of graphs. For more information, see the README on this repo.
