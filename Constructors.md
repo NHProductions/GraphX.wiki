@@ -1,4 +1,3 @@
-# Constructors
 Below are the constructors for the graphNode(), edge(), & graph() classes.
 
 graphNode(x,y,n):
